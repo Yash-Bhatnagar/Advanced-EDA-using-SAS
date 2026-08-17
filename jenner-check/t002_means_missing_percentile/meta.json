@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_means_missing_percentile",
+  "source_file": "Advanced EDA+ML using SAS.sas",
+  "source_blob_sha": "67711b1b6a22cd7b3eaef37182f8e30c83e19005",
+  "source_commit": "a3a532048a52eb88c9feaa1322fd5d5c3ee8e6b0",
+  "notes": "Missing-value check + percentile distribution stage (lines 22-55 of the original script): PROC MEANS nmiss, then PROC MEANS with the full percentile list run overall and split by churn=1/churn=0, using the script's own var_num macro variable. Same inline DATALINES substitution as t001 in place of the external CSV import."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_logistic_model",
+  "source_file": "Advanced EDA+ML using SAS.sas",
+  "source_blob_sha": "67711b1b6a22cd7b3eaef37182f8e30c83e19005",
+  "source_commit": "a3a532048a52eb88c9feaa1322fd5d5c3ee8e6b0",
+  "notes": "The predictive model stage (lines 164-169 of the original script): PROC LOGISTIC on the script's own var_num2 macro variable with descending/outmodel/lackfit, plus the xbeta/stdxbeta/predicted OUTPUT statement, run against churn as the binary target. Same inline DATALINES substitution as the other bundles in place of the external CSV import; run against the full 25-row sample rather than the t005 train/test split so the bundle is self-contained."
+}

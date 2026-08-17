@@ -1,0 +1,51 @@
+
+  Obs  CustID  Mobile_num  Churn  Age  Payment_Period         Product  Cust_Tenure     EducationField  Gender  Overall_cust_satisfation_score  Cust_Designation  CC_Satisfation_score  Cust_MaritalStatus  Cust_Income  Agent_Tenure  Complaint  YTD_contact_cnt  Due_date_day_cnt  Existing_policy_count  Miss_due_date_cnt
+-----  ------  ----------  -----  ---  --------------  --------------  -----------  -----------------  ------  ------------------------------  ----------------  --------------------  ------------------  -----------  ------------  ---------  ---------------  ----------------  ---------------------  -----------------
+    1   14524  9952180503      0   56  Yearly          Traditional               8  Statistics         Male                                 4  Executive                            3  Married                   18774             1          0               18                 7                      6                  0
+    2   15243  9890616032      0   32  Yearly          Traditional              24  CA                 Female                               3  Manager                              1  Married                   21731             8          0               19                10                      9                  2
+    3   14217  9955087311      0   38  Yearly          Pure_Term_Plan           14  Marketing_Diploma  Male                                 2  Manager                              4  Married                   20189             2          0               20                 6                      4                  2
+    4   10254  9926562806      0   37  Yearly          Traditional              11  Statistics         Female                               4  Manager                              5  Single                    21545             3          1               18                10                      5                  1
+    5   12033  9903258452      1   37  Yearly          Traditional               1  Other              Male                                 2  Executive                            1  Single                    17686             1          1               18                10                      1                  9
+    6   11696  9887135177      0   30  Yearly          Traditional               8  Statistics         Male                                 2  Executive                            1  Married                   17177             3          0               22                 7                      3                  2
+    7   14845  9874536218      0   55  Yearly          Traditional              16  Statistics         Male                                 3  Senior_Manager                       4  Married                   26648             2          0               31                14                     15                  0
+    8   14446  9895303361      0   31  Yearly          Traditional              13  CA                 Female                               3  Executive                            3  Married                   18645             2          0               18                 7                      9                  0
+    9   10914  9880055070      1   35  Yearly          Pure_Term_Plan            8  Marketing_Diploma  Female                               2  VP                                   4  Single                    33824             2          1               21                26                     14                  2
+   10   13822  9892618243      0   32  Monthly         Traditional              11  Statistics         Female                               2  Manager                              3  Single                    20998             5          1               20                11                     10                  1
+
+... 15 more observations (showing 10 of 25)
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: insData
+Observations:  25
+Variables:     20
+
+Variables (in creation order):
+
+  #  Variable                        Type    Len  Format  Label
+---  ------------------------------  ----  -----  ------  -----
+  1  CustID                           Num      8          
+  2  Mobile_num                       Num      8          
+  3  Churn                            Num      8          
+  4  Age                              Num      8          
+  5  Payment_Period                  Char     20          
+  6  Product                         Char     20          
+  7  Cust_Tenure                      Num      8          
+  8  EducationField                  Char     20          
+  9  Gender                          Char     10          
+ 10  Overall_cust_satisfation_score   Num      8          
+ 11  Cust_Designation                Char     20          
+ 12  CC_Satisfation_score             Num      8          
+ 13  Cust_MaritalStatus              Char     10          
+ 14  Cust_Income                      Num      8          
+ 15  Agent_Tenure                     Num      8          
+ 16  Complaint                        Num      8          
+ 17  YTD_contact_cnt                  Num      8          
+ 18  Due_date_day_cnt                 Num      8          
+ 19  Existing_policy_count            Num      8          
+ 20  Miss_due_date_cnt                Num      8          
+
+-------------------------------------------------------------------------------
+

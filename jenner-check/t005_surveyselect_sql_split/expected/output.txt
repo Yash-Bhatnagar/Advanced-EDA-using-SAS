@@ -1,0 +1,62 @@
+
+The SURVEYSELECT Procedure
+
+Selection Method     SRS
+Input Data Set       insdata
+Number of Obs Read   25
+Sample Size          8
+Sampling Weight      3.1250
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: test
+Observations:  8
+Variables:     21
+
+Variables (in creation order):
+
+  #  Variable                        Type    Len  Format  Label
+---  ------------------------------  ----  -----  ------  -----
+  1  CUSTID                           Num      8          
+  2  MOBILE_NUM                       Num      8          
+  3  CHURN                            Num      8          
+  4  AGE                              Num      8          
+  5  PAYMENT_PERIOD                  Char      8          
+  6  PRODUCT                         Char     14          
+  7  CUST_TENURE                      Num      8          
+  8  EDUCATIONFIELD                  Char     17          
+  9  GENDER                          Char      8          
+ 10  OVERALL_CUST_SATISFATION_SCORE   Num      8          
+ 11  CUST_DESIGNATION                Char     14          
+ 12  CC_SATISFATION_SCORE             Num      8          
+ 13  CUST_MARITALSTATUS              Char      8          
+ 14  CUST_INCOME                      Num      8          
+ 15  AGENT_TENURE                     Num      8          
+ 16  COMPLAINT                        Num      8          
+ 17  YTD_CONTACT_CNT                  Num      8          
+ 18  DUE_DATE_DAY_CNT                 Num      8          
+ 19  EXISTING_POLICY_COUNT            Num      8          
+ 20  MISS_DUE_DATE_CNT                Num      8          
+ 21  SamplingWeight                   Num      8          
+
+-------------------------------------------------------------------------------
+
+                   Percent distribution of customers who have and haven't churned in the TEST dataset
+
+                                                   The FREQ Procedure
+
+CHURN    Frequency    Percent
+------------------------------
+0                3     37.50
+1                5     62.50
+                   Percent distribution of customers who have and haven't churned in the TEST dataset
+
+                  Percent distribution of customers who have and haven't churned in the TRAIN dataset
+
+                                                   The FREQ Procedure
+
+Churn    Frequency    Percent
+------------------------------
+0               14     82.35
+1                3     17.65

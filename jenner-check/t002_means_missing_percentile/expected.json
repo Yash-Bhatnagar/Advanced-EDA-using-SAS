@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T14:58:00Z",
+  "_captured_run_id": "r_89cba9ca2d504552a82d5e5c88a7d5ea",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 25 rows from DATALINES.",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

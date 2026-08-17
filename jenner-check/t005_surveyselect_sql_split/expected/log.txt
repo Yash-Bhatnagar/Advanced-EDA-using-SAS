@@ -1,0 +1,24 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA insData
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote insData (25 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SURVEYSELECT data=insdata
+
+NOTE: PROC SURVEYSELECT completed.
+NOTE: PROC CONTENTS data=test
+
+NOTE: PROC CONTENTS completed: 8 observations, 21 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Table train created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
