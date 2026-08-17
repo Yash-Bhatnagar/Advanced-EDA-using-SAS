@@ -1,0 +1,6 @@
+
+  Obs  CustID  Age  EducationField  Gender  Cust_Income
+-----  ------  ---  --------------  ------  -----------
+    1   14524   56  Statistics      Male          18774
+    2   15243   32  CA              Female        21731
+

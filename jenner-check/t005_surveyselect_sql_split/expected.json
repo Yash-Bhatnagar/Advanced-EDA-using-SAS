@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T15:08:00Z",
+  "_captured_run_id": "r_7f81dd4b2a7b44748cac8350caa77826",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 25 rows from DATALINES.",
+    "NOTE: PROC SURVEYSELECT completed.",
+    "NOTE: PROC CONTENTS completed: 8 observations, 21 variables",
+    "NOTE: Table train created."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

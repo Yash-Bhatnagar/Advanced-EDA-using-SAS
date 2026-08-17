@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_freq_categorical",
+  "source_file": "Advanced EDA+ML using SAS.sas",
+  "source_blob_sha": "67711b1b6a22cd7b3eaef37182f8e30c83e19005",
+  "source_commit": "a3a532048a52eb88c9feaa1322fd5d5c3ee8e6b0",
+  "notes": "Categorical distribution stage (lines 79-120 of the original script): PROC FREQ over the script's own var_cat macro variable, plus the churn-rate PROC FREQ. Same inline DATALINES substitution as t001/t002 in place of the external CSV import."
+}

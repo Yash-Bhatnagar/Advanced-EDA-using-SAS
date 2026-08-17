@@ -1,0 +1,48 @@
+                                    Percentage distribution of categorical variables
+
+                                                   The FREQ Procedure
+
+Payment_Period    Frequency    Percent
+---------------------------------------
+Monthly                   4     16.00
+Quarterly                 2      8.00
+Yearly                   19     76.00
+
+Product           Frequency    Percent
+---------------------------------------
+Pure_Term_Plan            6     24.00
+Traditional              19     76.00
+
+EducationField       Frequency    Percent
+------------------------------------------
+CA                           6     24.00
+Engineer                     2      8.00
+Marketing_Diploma            4     16.00
+Other                        1      4.00
+Statistics                  12     48.00
+
+Gender    Frequency    Percent
+-------------------------------
+Female           12     48.00
+Male             13     52.00
+
+Cust_Designation    Frequency    Percent
+-----------------------------------------
+Executive                  11     44.00
+Manager                     7     28.00
+Senior_Manager              6     24.00
+VP                          1      4.00
+
+Cust_MaritalStatus    Frequency    Percent
+-------------------------------------------
+Divorced                      2      8.00
+Married                      10     40.00
+Single                       13     52.00
+                   Percent distribution of customers who have and haven't churned in the main dataset
+
+                                                   The FREQ Procedure
+
+Churn    Frequency    Percent
+------------------------------
+0               17     68.00
+1                8     32.00

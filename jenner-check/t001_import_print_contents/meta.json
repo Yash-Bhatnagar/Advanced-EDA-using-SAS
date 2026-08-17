@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_print_contents",
+  "source_file": "Advanced EDA+ML using SAS.sas",
+  "source_blob_sha": "67711b1b6a22cd7b3eaef37182f8e30c83e19005",
+  "source_commit": "a3a532048a52eb88c9feaa1322fd5d5c3ee8e6b0",
+  "notes": "Import/inspect stage (lines 1-19 of the original script): PROC PRINT(obs=10) + PROC CONTENTS. The original FILENAME/PROC IMPORT reading '/folders/myfolders/GP week 4/Life+Insurance+Dataset.csv' was replaced with an inline DATALINES block sampled from the repo's own Life+Insurance+Dataset.csv (8 churners + 17 non-churners, stratified) so the bundle is self-contained."
+}

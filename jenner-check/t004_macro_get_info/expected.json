@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T15:02:00Z",
+  "_captured_run_id": "r_e4b40510e74842f59d88deb485705638",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 25 rows from DATALINES.",
+    "NOTE: DATA output",
+    "NOTE: Read 2 rows from insData.",
+    "NOTE: Wrote output (2 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 2 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

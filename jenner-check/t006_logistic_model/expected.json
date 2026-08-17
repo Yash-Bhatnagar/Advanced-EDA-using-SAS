@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T15:12:00Z",
+  "_captured_run_id": "r_c06d5034ea7b4313b90dc6b8b3e98efd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 25 rows from DATALINES.",
+    "NOTE: PROC LOGISTIC data=insData",
+    "NOTE: Output dataset train_output written with 25 observations.",
+    "NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json",
+    "NOTE: PROC PRINT completed: 10 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

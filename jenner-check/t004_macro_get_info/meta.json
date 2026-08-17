@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_get_info",
+  "source_file": "Advanced EDA+ML using SAS.sas",
+  "source_blob_sha": "67711b1b6a22cd7b3eaef37182f8e30c83e19005",
+  "source_commit": "a3a532048a52eb88c9feaa1322fd5d5c3ee8e6b0",
+  "notes": "The repo's %get_info macro (lines 88-105 of the original script) called unmodified, looking up two mobile numbers drawn from the sampled rows (9952180503, 9890616032) and confirming it returns exactly the matching CustID/Age/EducationField/Gender/Cust_Income rows. Same inline DATALINES substitution as the other bundles in place of the external CSV import."
+}
